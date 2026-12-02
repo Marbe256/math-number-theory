@@ -49,7 +49,7 @@ $$ 2S(a, a+c, n) = \sum_{k=1}^{n-1} W^a P(c) \quad \dots (4) $$
 
 $$ u^c + v^c = \sum_{j=0}^{\lfloor c/2 \rfloor} \frac{c}{c-j} \binom{c-j}{j} (-\alpha)^j x^{c-2j} \quad \dots (5) $$
 
-ここで $u = k, v = n-k$ と設定すると、$x = k + (n-k) = n$、$\alpha = k(n-k) = W$ となり、左辺は $P(c)$ に一致する。これらを式(5)へ代入し、$(-\alpha)^j = (-1)^j W^j$ と整理することで、$P(c)$ の展開式を得る。
+ここで $u = k, v = n-k$ と設定すると、 $x = k + (n-k) = n$、 $\alpha = k(n-k) = W$ となり、左辺は $P(c)$ に一致する。これらを式(5)へ代入し、 $(-\alpha)^j = (-1)^j W^j$ と整理することで、 $P(c)$ の展開式を得る。
 
 $$ P(c) = \sum_{j=0}^{\lfloor c/2 \rfloor} (-1)^j \frac{c}{c-j} \binom{c-j}{j} n^{c-2j} W^j \quad \dots (6) $$
 

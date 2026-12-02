@@ -17,6 +17,10 @@ title: Mathematical Number Theory
 - **[多項式差分における連鎖分割理論と畳み込みべき乗和の代数構造](Algebraic_Structure_Convolutional_Power_Sums.md)** (2026/05/27)
 - **[多項式階差における連鎖分割の理論：離散畳み込み和のパリティ・バイパス則と次元半減](Parity_Bypass_and_Dimension_Halving_LP.md)** (2026/05/27)
 - **[有限べき乗和の対称核分解におけるウェアリングの公式の適用と被加数構造](finite_power_sum_warings_formula.md)** (2026/09/23)
+- **[対称べき乗和の項別恒等式と端点・中心評価：連鎖分割の境界条件の統一とベルヌーイ数漸化式の導出](endpoint_center_evaluation_symmetric_power_sums.md)** (2026/10/30)
+- **[偶数差から奇数差への逆連鎖分割：パリティ制限付き分割によるベルヌーイ数の組合せ表示](inverse_parity_restricted_linked_partitions.md)** (2026/11/01)
+- **[多項式差分のパリティ制限付き連鎖分割（偶数差から奇数差へ）：対称べき乗和からベルヌーイ数へ](parity_restricted_linked_partitions_even_to_odd.md)** (2026/11/05)
+- **[二項展開による逆連鎖分割の係数決定とベルヌーイ数漸化式の導出](Inverse_LP_beta.md)** (2026/12/01)
 
 ## ドキュメント
 

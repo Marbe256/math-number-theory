@@ -14,7 +14,7 @@ $$
 (n+k)^\alpha = \sum_{p=0}^{\alpha} {}_\alpha C_{p} n^{\alpha-p} k^{p} \quad (1)
 $$
 
-この式に $m$ 階差分を適用すると、$p < m$ の項は消滅するため、和の範囲は $m$ から $\alpha$ となる。
+この式に $m$ 階差分を適用すると、 $p < m$ の項は消滅するため、和の範囲は $m$ から $\alpha$ となる。
 
 $$
 \Delta^m (n+k)^\alpha = \sum_{p=m}^{\alpha} {}_\alpha C_{p} n^{\alpha-p} \cdot (\Delta^m k^{p}) \quad (2)
