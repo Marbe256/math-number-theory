@@ -279,7 +279,7 @@ $$\frac1{c+1}\binom{c+1}{j}\cdot\frac1{2m+1}\Bigl[\binom{2m+1}{1}\beta_1-\sum_{q
 
 **命題1**　 $N\ge2$ を偶数とする。
 
-$$ \sum_{\substack{s\ \text{偶数} \newline 0 \le s<N}} \binom{N}{s}\beta_s = \binom{N}{1}\beta_1 \qquad (29) $$
+$$ \sum_{\substack{s\ \text{偶数} \newline 0 \le s\le N-1}} \binom{N}{s}\beta_s = \binom{N}{1}\beta_1 \qquad (29) $$
 
 *証明.*　偶数 $c\ge2$ について、式 (13) の偶数の項に式 (24) を代入すると、奇数次の $P(j)$ だけが残る。 $j$ を奇数とし、 $c-j=2m+1$ とおく。 $n^{2m+1}P(j)$ の係数は、次の2種類の項から生じる。
 
@@ -312,7 +312,7 @@ $$\sum_{q=0}^{m}\binom{2m+2}{2q}\beta_{2q}=\frac{2m+2}2=\binom{2m+2}{1}\beta_1$$
 ### 8.1 2つの条件の統合
 式 (23) で $N=c+1$ とおくと、奇数 $N\ge3$ について式 (29) と同じ形になる。したがって、
 
-$$\sum_{\substack{s\ \text{偶数} \newline 0\le s<N}}\binom{N}{s}\beta_s=\binom{N}{1}\beta_1\qquad(N\ge2) \qquad (33)$$
+$$\sum_{\substack{s\ \text{偶数} \newline 0\le s\le N-1}}\binom{N}{s}\beta_s=\binom{N}{1}\beta_1\qquad(N\ge2) \qquad (33)$$
 
 が成り立つ。 $N$ が奇数の場合は奇数次の二項展開（式 (9) から式 (23)）、 $N$ が偶数の場合は偶数次の二項展開（式 (13) から式 (29)）による。
 
