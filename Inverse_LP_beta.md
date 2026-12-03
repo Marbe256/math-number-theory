@@ -180,7 +180,7 @@ $$\begin{aligned}
 ### 5.1 定義
 **偶数の $c\ge2$**　式 (9) の偶数の項を式 (11) により置き換え尽くすと、式 (12) により
 
-$$\frac n2P(c)=\sum_{\substack{j\ \text{奇数}\\1\le j\le c+1}}x_jn^{c+1-j}P(j) \qquad (17)$$
+$$\frac n2P(c)=\sum_{\substack{j\ \text{奇数} \\ 1\le j\le c+1}}x_jn^{c+1-j}P(j) \qquad (17)$$
 
 の形になる。式 (6) により、係数 $x_j$ は一通りに定まる。 $P(c+1)$ は式 (9) の先頭の項からのみ生じるので、 $x_{c+1}=\frac1{c+1}$ である。 $P(1)$ の係数を $\beta_c$ とおく。
 
@@ -216,7 +216,7 @@ $$\sum_{r=0}^{c}(-1)^r\binom{c+1}{r}\beta_r=0\qquad(c\ \text{偶数},\ c\ge2) \q
 
 となる。式 (19) により、奇数の項は $r=1$ だけが残る。
 
-$$\sum_{\substack{r\ \text{偶数}\\0\le r\le c}}\binom{c+1}{r}\beta_r=\binom{c+1}{1}\beta_1\qquad(c\ \text{偶数},\ c\ge2) \qquad (23)$$
+$$\sum_{\substack{r\ \text{偶数} \\ 0\le r\le c}}\binom{c+1}{r}\beta_r=\binom{c+1}{1}\beta_1\qquad(c\ \text{偶数},\ c\ge2) \qquad (23)$$
 
 ### 5.4 経路の和としての表示
 式 (20) の右辺の $\beta_r$ を、式 (20) によりさらに展開する。 $\beta_4$ の場合、
@@ -279,7 +279,7 @@ $$\frac1{c+1}\binom{c+1}{j}\cdot\frac1{2m+1}\Bigl[\binom{2m+1}{1}\beta_1-\sum_{q
 
 **命題1**　 $N\ge2$ を偶数とする。
 
-$$\sum_{\substack{s\ \text{偶数}\\0\le s<N}}\binom{N}{s}\beta_s=\binom{N}{1}\beta_1 \qquad (29)$$
+$$\sum_{\substack{s\ \text{偶数} \\ 0\le s<N}}\binom{N}{s}\beta_s=\binom{N}{1}\beta_1 \qquad (29)$$
 
 *証明.*　偶数 $c\ge2$ について、式 (13) の偶数の項に式 (24) を代入すると、奇数次の $P(j)$ だけが残る。 $j$ を奇数とし、 $c-j=2m+1$ とおく。 $n^{2m+1}P(j)$ の係数は、次の2種類の項から生じる。
 
@@ -312,7 +312,7 @@ $$\sum_{q=0}^{m}\binom{2m+2}{2q}\beta_{2q}=\frac{2m+2}2=\binom{2m+2}{1}\beta_1$$
 ### 8.1 2つの条件の統合
 式 (23) で $N=c+1$ とおくと、奇数 $N\ge3$ について式 (29) と同じ形になる。したがって、
 
-$$\sum_{\substack{s\ \text{偶数}\\0\le s<N}}\binom{N}{s}\beta_s=\binom{N}{1}\beta_1\qquad(N\ge2) \qquad (33)$$
+$$\sum_{\substack{s\ \text{偶数} \\ 0\le s<N}}\binom{N}{s}\beta_s=\binom{N}{1}\beta_1\qquad(N\ge2) \qquad (33)$$
 
 が成り立つ。 $N$ が奇数の場合は奇数次の二項展開（式 (9) から式 (23)）、 $N$ が偶数の場合は偶数次の二項展開（式 (13) から式 (29)）による。
 
@@ -369,7 +369,7 @@ $$\frac n2S(a,a+c,n)=\sum_{m=0}^{c/2}\frac1{c+1}\binom{c+1}{2m+1}B_{c-2m}n^{c-2m
 ### 9.1 ベルヌーイ多項式の反転対称性
 ベルヌーイ多項式を $B_N(x)=\sum_{s=0}^{N}\binom NsB_sx^{N-s}$ と定める。式 (37) は $k$ と $n$ について $c+1$ 次の同次式であるから、式 (5) により $n=1$ の場合と同値である。 $N=c+1$ とおき、 $n=1$ の式 (37) に $N$ を掛けると、
 
-$$\frac N2p_c(u)=\sum_{\substack{s\ \text{偶数}\\0\le s\le c}}\binom{N}{s}B_sp_{N-s}(u) \qquad (40)$$
+$$\frac N2p_c(u)=\sum_{\substack{s\ \text{偶数} \\ 0\le s\le c}}\binom{N}{s}B_sp_{N-s}(u) \qquad (40)$$
 
 となる。一方、 $B_N(u)+B_N(1-u)=\sum_{s=0}^{N}\binom NsB_sp_{N-s}(u)$ において、 $s=1$ の項は $-\frac N2p_c(u)$ であり、 $3$ 以上の奇数 $s$ の項は $B_s=0$ により消える。したがって、式 (40) は
 
