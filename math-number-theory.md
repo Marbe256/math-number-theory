@@ -24,7 +24,7 @@ $$
 $k^{p}$ に $m$ 階差分を作用させた際に現れる $j$ 次項の係数 $\text{Coeff}(p, m, j)$ を次のように定義する。
 
 $$
-\Delta^m k^{p} = \sum_{j=0}^{p-m} \text{Coeff}(p, m, j) \, k^j \quad (3)
+\Delta^m k^{p} = \sum_{j=0}^{p-m} \text{Coeff}(p, m, j)  k^j \quad (3)
 $$
 
 この係数は、二項係数の連鎖的な積の総和として記述可能である。

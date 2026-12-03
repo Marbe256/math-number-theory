@@ -16,7 +16,7 @@ $$S(a,b,n)=\sum_{k=1}^{n-1}k^a(n-k)^b \qquad (1)$$
 
 は、和の順序の反転により $S(a,b,n)=S(b,a,n)$ を満たす。[Mat-PR] では、この対称性による折り返しを用いて、奇数差の和を偶数差の和で表すパリティ制限付き連鎖分割を構成した。[Mat-IPR] では、その逆方向として、偶数 $c$ について
 
-$$\frac n2\,S(a,a+c,n)=\sum_{m=0}^{c/2}R^{(c)}_{2m+1}\,n^{c-2m}\,S(a,a+2m+1,n),\qquad R^{(c)}_{2m+1}=\frac1{c+1}\binom{c+1}{2m+1}B_{c-2m}$$
+$$\frac n2S(a,a+c,n)=\sum_{m=0}^{c/2}R^{(c)}_{2m+1}n^{c-2m}S(a,a+2m+1,n),\qquad R^{(c)}_{2m+1}=\frac1{c+1}\binom{c+1}{2m+1}B_{c-2m}$$
 
 を逆連鎖分割と呼び、係数を母関数 $\frac t2\coth\frac t2$ により決定した。[Mat-IPR] の付録A では、ベルヌーイ多項式の反転対称性による別証も与えている。また [Mat-EC] では、 $P(c)$ の指数型母関数の分解と端点評価により、ベルヌーイ数の漸化式を、ベルヌーイ数の母関数を用いずに導いている。
 
@@ -51,14 +51,14 @@ $$P(0)=2,\qquad P(1)=n \qquad (3)$$
 
 である。 $a\ge0$ を固定すると、 $k$ を $n-k$ に置き換えることにより
 
-$$\sum_{k=1}^{n-1}W^aP(j)=2\,S(a,a+j,n) \qquad (4)$$
+$$\sum_{k=1}^{n-1}W^aP(j)=2S(a,a+j,n) \qquad (4)$$
 
 が成り立つ。したがって、 $P$ についての恒等式に $W^a$ を掛けて $k=1,\dots,n-1$ で和を取れば、 $S$ についての恒等式が得られる。以下では $P$ について示す。
 
 ### 2.2 線形独立性
 $u=k/n$ とおき、 $p_j(u)=u^j+(1-u)^j$ と定める。
 
-$$P(j)=n^j\,p_j(u) \qquad (5)$$
+$$P(j)=n^jp_j(u) \qquad (5)$$
 
 **補題1（線形独立性）**　 $j$ が奇数のとき、 $p_j(u)$ は $u$ について $j-1$ 次であり、最高次の係数は $j$ である。したがって、 $p_1,p_3,p_5,\dots$ は線形独立である。
 
@@ -66,7 +66,7 @@ $$P(j)=n^j\,p_j(u) \qquad (5)$$
 
 補題1は次の形で用いる。 $d$ を整数とし、 $j$ を奇数、 $x_j$ を定数とする。
 
-$$\sum_{j}x_j\,n^{d-j}P(j)=n^d\sum_{j}x_j\,p_j(u)=0\ \Longrightarrow\ x_j=0\ (\text{すべての}\ j) \qquad (6)$$
+$$\sum_{j}x_jn^{d-j}P(j)=n^d\sum_{j}x_jp_j(u)=0\ \Longrightarrow\ x_j=0\ (\text{すべての}\ j) \qquad (6)$$
 
 すなわち、 $n^{d-j}P(j)$（ $j$ 奇数）の一次結合で表したとき、係数は一通りに定まる。
 
@@ -91,11 +91,11 @@ $$P(c)=\sum_{r=0}^{c}(-1)^r\binom{c}{r}n^{c-r}P(r) \qquad (7)$$
 ### 3.2 奇数次の二項展開
 $c$ を偶数とし、式 (7) の $c$ を $c+1$ に置き換える。 $r=c$ と $r=c+1$ の項を和から分けると、 $(-1)^c=1$ により
 
-$$P(c+1)=\sum_{r=0}^{c-1}(-1)^r\binom{c+1}{r}n^{c+1-r}P(r)+(c+1)\,nP(c)-P(c+1)$$
+$$P(c+1)=\sum_{r=0}^{c-1}(-1)^r\binom{c+1}{r}n^{c+1-r}P(r)+(c+1)nP(c)-P(c+1)$$
 
 となる。移項して、
 
-$$(c+1)\,nP(c)=2P(c+1)-\sum_{r=0}^{c-1}(-1)^r\binom{c+1}{r}n^{c+1-r}P(r) \qquad (8)$$
+$$(c+1)nP(c)=2P(c+1)-\sum_{r=0}^{c-1}(-1)^r\binom{c+1}{r}n^{c+1-r}P(r) \qquad (8)$$
 
 両辺を $2(c+1)$ で割り、和の前に $\frac n2$ をくくり出す。
 
@@ -111,7 +111,7 @@ $$\frac n2P(0)=P(1) \qquad (10)$$
 
 $$\begin{aligned}
 r\ \text{偶数}:&\quad \frac n2\cdot n^{c-r}P(r)=n^{c-r}\cdot\frac n2P(r)\qquad\text{（式 (9) を}\ r\ \text{について用いて置き換える）}\\
-r\ \text{奇数}:&\quad \frac n2\cdot n^{c-r}P(r)=\frac12\,n^{c-r+1}P(r)\qquad\text{（そのまま残す）}
+r\ \text{奇数}:&\quad \frac n2\cdot n^{c-r}P(r)=\frac12n^{c-r+1}P(r)\qquad\text{（そのまま残す）}
 \end{aligned} \qquad (11)$$
 
 置き換えのたびに偶数の添字は小さくなり、有限回で式 (10) に至る。
@@ -140,7 +140,7 @@ $$\begin{aligned}
 &=\frac{P(3)}3+\frac13\Bigl[-\binom30+\frac12\binom31\Bigr]n^2P(1)\qquad\text{（式 (10)）}
 \end{aligned}$$
 
-$$\frac n2P(2)=\frac{P(3)}3+\frac16\,n^2P(1) \qquad (14)$$
+$$\frac n2P(2)=\frac{P(3)}3+\frac16n^2P(1) \qquad (14)$$
 
 ### 4.2 $c=4$
 
@@ -149,7 +149,7 @@ $$\begin{aligned}
 &=\frac{P(5)}5+\frac15\Bigl[\frac12\binom53-\frac13\binom52\Bigr]n^2P(3)+\frac15\Bigl[-\binom50+\frac12\binom51-\frac16\binom52\Bigr]n^4P(1)\qquad\text{（式 (10)(14)）}
 \end{aligned}$$
 
-$$\frac n2P(4)=\frac{P(5)}5+\frac13\,n^2P(3)-\frac1{30}\,n^4P(1) \qquad (15)$$
+$$\frac n2P(4)=\frac{P(5)}5+\frac13n^2P(3)-\frac1{30}n^4P(1) \qquad (15)$$
 
 ### 4.3 $c=6$
 式 (9) の偶数の項を式 (10)(14)(15) で置き換え、 $P(j)$ ごとにまとめる。
@@ -160,15 +160,15 @@ n^4P(3):&\quad \frac17\Bigl[\frac12\binom73-\frac13\binom72-\frac13\binom74\Bigr
 n^6P(1):&\quad \frac17\Bigl[-\binom70+\frac12\binom71-\frac16\binom72+\frac1{30}\binom74\Bigr]=\frac1{42}
 \end{aligned}$$
 
-$$\frac n2P(6)=\frac{P(7)}7+\frac12\,n^2P(5)-\frac16\,n^4P(3)+\frac1{42}\,n^6P(1) \qquad (16)$$
+$$\frac n2P(6)=\frac{P(7)}7+\frac12n^2P(5)-\frac16n^4P(3)+\frac1{42}n^6P(1) \qquad (16)$$
 
 ### 4.4 係数の構造
 式 (14)(15)(16) を $\frac1{c+1}$ と二項係数でくくり直すと、
 
 $$\begin{aligned}
-\frac n2P(2)&=\frac13\Bigl[\binom30P(3)+\binom32\cdot\frac16\,n^2P(1)\Bigr]\\
-\frac n2P(4)&=\frac15\Bigl[\binom50P(5)+\binom52\cdot\frac16\,n^2P(3)+\binom54\cdot\Bigl(-\frac1{30}\Bigr)n^4P(1)\Bigr]\\
-\frac n2P(6)&=\frac17\Bigl[\binom70P(7)+\binom72\cdot\frac16\,n^2P(5)+\binom74\cdot\Bigl(-\frac1{30}\Bigr)n^4P(3)+\binom76\cdot\frac1{42}\,n^6P(1)\Bigr]
+\frac n2P(2)&=\frac13\Bigl[\binom30P(3)+\binom32\cdot\frac16n^2P(1)\Bigr]\\
+\frac n2P(4)&=\frac15\Bigl[\binom50P(5)+\binom52\cdot\frac16n^2P(3)+\binom54\cdot\Bigl(-\frac1{30}\Bigr)n^4P(1)\Bigr]\\
+\frac n2P(6)&=\frac17\Bigl[\binom70P(7)+\binom72\cdot\frac16n^2P(5)+\binom74\cdot\Bigl(-\frac1{30}\Bigr)n^4P(3)+\binom76\cdot\frac1{42}n^6P(1)\Bigr]
 \end{aligned}$$
 
 となる。二項係数の後の数は $c$ によらず、 $n$ の指数だけで定まっている。これらの数は、各式の $P(1)$ の係数として現れる。第5節では $P(1)$ の係数を数列として定め、第6節でこの構造を一般の $c$ について示す。
@@ -180,13 +180,13 @@ $$\begin{aligned}
 ### 5.1 定義
 **偶数の $c\ge2$**　式 (9) の偶数の項を式 (11) により置き換え尽くすと、式 (12) により
 
-$$\frac n2P(c)=\sum_{\substack{j\ \text{奇数}\\1\le j\le c+1}}x_j\,n^{c+1-j}P(j) \qquad (17)$$
+$$\frac n2P(c)=\sum_{\substack{j\ \text{奇数}\\1\le j\le c+1}}x_jn^{c+1-j}P(j) \qquad (17)$$
 
 の形になる。式 (6) により、係数 $x_j$ は一通りに定まる。 $P(c+1)$ は式 (9) の先頭の項からのみ生じるので、 $x_{c+1}=\frac1{c+1}$ である。 $P(1)$ の係数を $\beta_c$ とおく。
 
-$$\frac n2P(c)=\frac{P(c+1)}{c+1}+\bigl(P(3),\dots,P(c-1)\ \text{の項}\bigr)+\beta_c\,n^cP(1)\qquad(c\ge2) \qquad (18)$$
+$$\frac n2P(c)=\frac{P(c+1)}{c+1}+\bigl(P(3),\dots,P(c-1)\ \text{の項}\bigr)+\beta_cn^cP(1)\qquad(c\ge2) \qquad (18)$$
 
-**$c=0$ と奇数の $c$**　 $c=0$ では、式 (10) により $\beta_0=1$ とする。奇数の $r$ では、 $\frac n2P(r)=\frac12\,nP(r)$ がすでに式 (17) の形であり、式 (6) によりこれが唯一の表示である。そこで、 $P(1)$ の係数として $\beta_r$ を定める。以上により、
+**$c=0$ と奇数の $c$**　 $c=0$ では、式 (10) により $\beta_0=1$ とする。奇数の $r$ では、 $\frac n2P(r)=\frac12nP(r)$ がすでに式 (17) の形であり、式 (6) によりこれが唯一の表示である。そこで、 $P(1)$ の係数として $\beta_r$ を定める。以上により、
 
 $$\beta_0=1,\qquad \beta_1=\frac12,\qquad \beta_3=\beta_5=\cdots=0 \qquad (19)$$
 
@@ -235,7 +235,7 @@ $$\begin{aligned}
 
 **定理1**　 $c\ge0$ を偶数とする。
 
-$$\frac n2P(c)=\frac1{c+1}\sum_{m=0}^{c/2}\binom{c+1}{2m}\beta_{2m}\,n^{2m}\,P(c+1-2m) \qquad (24)$$
+$$\frac n2P(c)=\frac1{c+1}\sum_{m=0}^{c/2}\binom{c+1}{2m}\beta_{2m}n^{2m}P(c+1-2m) \qquad (24)$$
 
 *証明.*　 $c$ についての帰納法による。 $c=0$ では、右辺は $\binom10\beta_0P(1)=P(1)$ であり、式 (10) と一致する。
 
@@ -247,17 +247,17 @@ $j$ を $1\le j\le c-1$ の奇数とし、 $2m=c+1-j$ とおく。 $n^{2m}P(j)$ 
 
 $r=j$ の項：
 
-$$\frac n2\cdot\frac1{c+1}\binom{c+1}{j}n^{c-j}P(j)=\frac1{c+1}\binom{c+1}{j}\beta_1\,n^{2m}P(j) \qquad (25)$$
+$$\frac n2\cdot\frac1{c+1}\binom{c+1}{j}n^{c-j}P(j)=\frac1{c+1}\binom{c+1}{j}\beta_1n^{2m}P(j) \qquad (25)$$
 
 $r=j-1+2q$（ $q=0,1,\dots,m-1$ ）の項：仮定 (24) を $r$ について用いると、 $r+1-2q=j$、 $c-r+2q=2m$ により
 
-$$-\frac1{c+1}\binom{c+1}{r}n^{c-r}\cdot\frac n2P(r)\ \to\ -\frac1{c+1}\binom{c+1}{r}\frac1{r+1}\binom{r+1}{2q}\beta_{2q}\,n^{2m}P(j) \qquad (26)$$
+$$-\frac1{c+1}\binom{c+1}{r}n^{c-r}\cdot\frac n2P(r)\ \to\ -\frac1{c+1}\binom{c+1}{r}\frac1{r+1}\binom{r+1}{2q}\beta_{2q}n^{2m}P(j) \qquad (26)$$
 
 となる。 $c+1-r=2m+1-2q$ を用いて二項係数の積を整理すると、
 
 $$\begin{aligned}
-\binom{c+1}{r}\frac1{r+1}\binom{r+1}{2q}&=\frac{(c+1)!}{r!\,(c+1-r)!}\cdot\frac{r!}{(2q)!\,j!}
-=\frac{(c+1)!}{j!\,(2m)!}\cdot\frac{(2m)!}{(2q)!\,(2m+1-2q)!}\\
+\binom{c+1}{r}\frac1{r+1}\binom{r+1}{2q}&=\frac{(c+1)!}{r!(c+1-r)!}\cdot\frac{r!}{(2q)!j!}
+=\frac{(c+1)!}{j!(2m)!}\cdot\frac{(2m)!}{(2q)!(2m+1-2q)!}\\
 &=\binom{c+1}{j}\cdot\frac1{2m+1}\binom{2m+1}{2q}
 \end{aligned} \qquad (27)$$
 
@@ -289,11 +289,11 @@ $$(-1)^j\binom{c}{j}n^{c-j}P(j)=-\binom{c}{j}n^{2m+1}P(j) \qquad (30)$$
 
 $r=j-1+2q$（ $q=0,1,\dots,m$ ）の項：式 (24) を $r$ について用いると、
 
-$$\binom{c}{r}n^{c-r}P(r)=2\binom{c}{r}n^{c-r-1}\cdot\frac n2P(r)\ \to\ 2\binom{c}{r}\frac1{r+1}\binom{r+1}{2q}\beta_{2q}\,n^{2m+1}P(j) \qquad (31)$$
+$$\binom{c}{r}n^{c-r}P(r)=2\binom{c}{r}n^{c-r-1}\cdot\frac n2P(r)\ \to\ 2\binom{c}{r}\frac1{r+1}\binom{r+1}{2q}\beta_{2q}n^{2m+1}P(j) \qquad (31)$$
 
 となる。式 (27) と同様に、 $c-r=2m+2-2q$ により
 
-$$\binom{c}{r}\frac1{r+1}\binom{r+1}{2q}=\frac{c!}{j!\,(2q)!\,(2m+2-2q)!}=\binom{c}{j}\cdot\frac1{2m+2}\binom{2m+2}{2q} \qquad (32)$$
+$$\binom{c}{r}\frac1{r+1}\binom{r+1}{2q}=\frac{c!}{j!(2q)!(2m+2-2q)!}=\binom{c}{j}\cdot\frac1{2m+2}\binom{2m+2}{2q} \qquad (32)$$
 
 である。式 (13) の左辺は $n^{c-j}P(j)$（ $j$ 奇数）の一次結合であり、 $0$ に等しいので、式 (6) により各係数は $0$ である。式 (30)(31)(32) より、
 
@@ -348,15 +348,15 @@ $$\sum_{s=0}^{N-1}\binom{N}{s}\beta_s=N\qquad(N\ge2)$$
 ### 8.3 逆連鎖分割
 定理2を定理1に代入すると、偶数 $c\ge0$ について
 
-$$\frac n2P(c)=\frac1{c+1}\sum_{m=0}^{c/2}\binom{c+1}{2m}B_{2m}\,n^{2m}\,P(c+1-2m) \qquad (37)$$
+$$\frac n2P(c)=\frac1{c+1}\sum_{m=0}^{c/2}\binom{c+1}{2m}B_{2m}n^{2m}P(c+1-2m) \qquad (37)$$
 
 を得る。 $m$ を $\frac c2-m$ に置き換え、 $\binom{c+1}{c-2m}=\binom{c+1}{2m+1}$ を用いると、
 
-$$\frac n2P(c)=\sum_{m=0}^{c/2}\frac1{c+1}\binom{c+1}{2m+1}B_{c-2m}\,n^{c-2m}P(2m+1) \qquad (38)$$
+$$\frac n2P(c)=\sum_{m=0}^{c/2}\frac1{c+1}\binom{c+1}{2m+1}B_{c-2m}n^{c-2m}P(2m+1) \qquad (38)$$
 
 となる。式 (4) により、対称べき乗和について
 
-$$\frac n2\,S(a,a+c,n)=\sum_{m=0}^{c/2}\frac1{c+1}\binom{c+1}{2m+1}B_{c-2m}\,n^{c-2m}\,S(a,a+2m+1,n) \qquad (39)$$
+$$\frac n2S(a,a+c,n)=\sum_{m=0}^{c/2}\frac1{c+1}\binom{c+1}{2m+1}B_{c-2m}n^{c-2m}S(a,a+2m+1,n) \qquad (39)$$
 
 が成り立つ。これは [Mat-IPR] の逆連鎖分割（ $L_c=\frac12$ ）と一致する。
 
@@ -367,11 +367,11 @@ $$\frac n2\,S(a,a+c,n)=\sum_{m=0}^{c/2}\frac1{c+1}\binom{c+1}{2m+1}B_{c-2m}\,n^{
 本節の内容は、第2節から第8節の導出には用いない。
 
 ### 9.1 ベルヌーイ多項式の反転対称性
-ベルヌーイ多項式を $B_N(x)=\sum_{s=0}^{N}\binom NsB_s\,x^{N-s}$ と定める。式 (37) は $k$ と $n$ について $c+1$ 次の同次式であるから、式 (5) により $n=1$ の場合と同値である。 $N=c+1$ とおき、 $n=1$ の式 (37) に $N$ を掛けると、
+ベルヌーイ多項式を $B_N(x)=\sum_{s=0}^{N}\binom NsB_sx^{N-s}$ と定める。式 (37) は $k$ と $n$ について $c+1$ 次の同次式であるから、式 (5) により $n=1$ の場合と同値である。 $N=c+1$ とおき、 $n=1$ の式 (37) に $N$ を掛けると、
 
-$$\frac N2\,p_c(u)=\sum_{\substack{s\ \text{偶数}\\0\le s\le c}}\binom{N}{s}B_s\,p_{N-s}(u) \qquad (40)$$
+$$\frac N2p_c(u)=\sum_{\substack{s\ \text{偶数}\\0\le s\le c}}\binom{N}{s}B_sp_{N-s}(u) \qquad (40)$$
 
-となる。一方、 $B_N(u)+B_N(1-u)=\sum_{s=0}^{N}\binom NsB_s\,p_{N-s}(u)$ において、 $s=1$ の項は $-\frac N2\,p_c(u)$ であり、 $3$ 以上の奇数 $s$ の項は $B_s=0$ により消える。したがって、式 (40) は
+となる。一方、 $B_N(u)+B_N(1-u)=\sum_{s=0}^{N}\binom NsB_sp_{N-s}(u)$ において、 $s=1$ の項は $-\frac N2p_c(u)$ であり、 $3$ 以上の奇数 $s$ の項は $B_s=0$ により消える。したがって、式 (40) は
 
 $$B_N(1-u)=-B_N(u)\qquad(N\ \text{奇数}) \qquad (41)$$
 

@@ -161,7 +161,7 @@ $n$ が整数のとき、式(13)は式(1)と一致する。
 ### 6.2 端点の補正項を含む展開
 $n$ が整数で、 $n \to \infty$ のとき、次の漸近展開が成り立つ。
 
-$$S(a, b, n) \sim B(a+1, b+1)\, n^{a+b+1} + \sum_{j \ge 0} (-1)^j \binom{b}{j} \zeta(-a-j)\, n^{b-j} + \sum_{j \ge 0} (-1)^j \binom{a}{j} \zeta(-b-j)\, n^{a-j} \quad \dots (14)$$
+$$S(a, b, n) \sim B(a+1, b+1) n^{a+b+1} + \sum_{j \ge 0} (-1)^j \binom{b}{j} \zeta(-a-j) n^{b-j} + \sum_{j \ge 0} (-1)^j \binom{a}{j} \zeta(-b-j) n^{a-j} \quad \dots (14)$$
 
 右辺の第1項は式(6)の連続的近似である。第2項は $j$ が $0$ に近い端点、第3項は $j$ が $n$ に近い端点からの寄与である。級数は一般に発散し、漸近展開として用いる。第3項は、第2項で $a$ と $b$ を入れ替えたものであり、 $n$ が整数のとき式(2)から従う。
 
@@ -178,15 +178,15 @@ $a = \frac12$ 、 $b = \frac52$ で、各端点の項数 $J$ を変え、式(1)�
 ### 6.3 メリン変換による厳密な表示
 $\Re b > 0$ とし、 $x > 0$ について $(1-x)_+^b$ を、 $0 < x < 1$ では $(1-x)^b$ 、 $x \ge 1$ では $0$ とする。ベータ関数の積分から、メリン変換は
 
-$$\int_0^1 x^{s-1} (1-x)^b \, dx = \frac{\Gamma(s)\Gamma(b+1)}{\Gamma(s+b+1)} \quad (\Re s > 0) \quad \dots (15)$$
+$$\int_0^1 x^{s-1} (1-x)^b  dx = \frac{\Gamma(s)\Gamma(b+1)}{\Gamma(s+b+1)} \quad (\Re s > 0) \quad \dots (15)$$
 
 であり、逆変換により $c > 0$ として
 
-$$(1-x)_+^b = \frac{1}{2\pi \mathrm{i}} \int_{c-\mathrm{i}\infty}^{c+\mathrm{i}\infty} \frac{\Gamma(s)\Gamma(b+1)}{\Gamma(s+b+1)}\, x^{-s}\, ds \quad \dots (16)$$
+$$(1-x)_+^b = \frac{1}{2\pi \mathrm{i}} \int_{c-\mathrm{i}\infty}^{c+\mathrm{i}\infty} \frac{\Gamma(s)\Gamma(b+1)}{\Gamma(s+b+1)} x^{-s} ds \quad \dots (16)$$
 
 が成り立つ。 $j < n$ では $(n-j)^b = n^b (1 - j/n)_+^b$ であり、 $j \ge n$ の項は $0$ になる。式(16)を代入し、 $c > \Re a + 1$ ととって $\sum_{j \ge 1} j^{a-s} = \zeta(s-a)$ を用いると、
 
-$$S(a, b, n) = \frac{\Gamma(b+1)}{2\pi \mathrm{i}} \int_{c-\mathrm{i}\infty}^{c+\mathrm{i}\infty} \frac{\Gamma(s)}{\Gamma(s+b+1)}\, \zeta(s-a)\, n^{s+b}\, ds \quad \dots (17)$$
+$$S(a, b, n) = \frac{\Gamma(b+1)}{2\pi \mathrm{i}} \int_{c-\mathrm{i}\infty}^{c+\mathrm{i}\infty} \frac{\Gamma(s)}{\Gamma(s+b+1)} \zeta(s-a) n^{s+b} ds \quad \dots (17)$$
 
 を得る。条件は $\Re b > 0$ 、 $c > \max(0, \Re a + 1)$ であり、 $n$ は正の実数でよい（右辺の値は式(13)）。 $b$ が正の整数のとき、 $\frac{\Gamma(s)}{\Gamma(s+b+1)} = \frac{1}{s(s+1)\cdots(s+b)}$ である。
 
@@ -194,8 +194,8 @@ $$S(a, b, n) = \frac{\Gamma(b+1)}{2\pi \mathrm{i}} \int_{c-\mathrm{i}\infty}^{c+
 
 | 極 | 留数 | 式(14)の項 |
 |:--|:--|:--|
-| $s = a+1$ （ $\zeta(s-a)$ の極） | $\dfrac{\Gamma(a+1)\Gamma(b+1)}{\Gamma(a+b+2)}\, n^{a+b+1}$ | 第1項 $B(a+1, b+1)\, n^{a+b+1}$ |
-| $s = -j$ （ $\Gamma(s)$ の極、 $j = 0, 1, \dots$ ） | $(-1)^j \binom{b}{j} \zeta(-a-j)\, n^{b-j}$ | 第2項 |
+| $s = a+1$ （ $\zeta(s-a)$ の極） | $\dfrac{\Gamma(a+1)\Gamma(b+1)}{\Gamma(a+b+2)} n^{a+b+1}$ | 第1項 $B(a+1, b+1) n^{a+b+1}$ |
+| $s = -j$ （ $\Gamma(s)$ の極、 $j = 0, 1, \dots$ ） | $(-1)^j \binom{b}{j} \zeta(-a-j) n^{b-j}$ | 第2項 |
 
 式(17)の数値確認（ $\Re s = c$ 上で $|t| \le 120$ まで積分、 $c = \Re a + 2$ ）：
 
@@ -225,11 +225,11 @@ $$S_{\mathrm{sym}}(a, b, n) = \frac12 \left[ S(a, b, n) + S(b, a, n) \right] \qu
 ### 6.5 連鎖分割の関係式との関係
 偶数 $c$ について、逆連鎖分割（inverse_parity_restricted_linked_partitions.md）の関係式は、各 $j$ について成り立つ $P(p) = j^p + (n-j)^p$ の恒等式
 
-$$\frac{n}{2} P(c) = \sum_{m=0}^{c/2} R^{(c)}_{2m+1}\, n^{c-2m}\, P(2m+1), \qquad R^{(c)}_{2m+1} = \frac{1}{c+1}\binom{c+1}{2m+1} B_{c-2m} \quad \dots (19)$$
+$$\frac{n}{2} P(c) = \sum_{m=0}^{c/2} R^{(c)}_{2m+1} n^{c-2m} P(2m+1), \qquad R^{(c)}_{2m+1} = \frac{1}{c+1}\binom{c+1}{2m+1} B_{c-2m} \quad \dots (19)$$
 
 から、 $\{j(n-j)\}^a$ を掛けて和を取ることで得られる。式(19)は $j$ と $n$ の多項式としての恒等式なので、すべての実数 $j, n$ で成り立つ。したがって、
 
-$$\frac{n}{2} S_{\mathrm{sym}}(a, a+c, n) = \sum_{m=0}^{c/2} R^{(c)}_{2m+1}\, n^{c-2m}\, S_{\mathrm{sym}}(a, a+2m+1, n) \quad \dots (20)$$
+$$\frac{n}{2} S_{\mathrm{sym}}(a, a+c, n) = \sum_{m=0}^{c/2} R^{(c)}_{2m+1} n^{c-2m} S_{\mathrm{sym}}(a, a+2m+1, n) \quad \dots (20)$$
 
 は、すべての実数 $n > 0$ で成り立つ。 $a = \frac12$ 、 $c = 2$ 、 $n = 5.4,\ 5.5,\ 7.9$ で、両辺の差は $3 \times 10^{-28}$ 以下であった（30桁）。一方、 $S_{\mathrm{sym}}$ を $S$ に置き換えた式の差は、 $n = 5$ 、 $6$ で $10^{-19}$ 程度（計算精度の範囲で $0$ ）、 $n = 5.4,\ 5.5,\ 5.9$ で $-0.4754,\ -0.6015,\ -0.3352$ であった。整数 $n$ が使われるのは、 $S = S_{\mathrm{sym}}$ となる点だけである。
 
@@ -239,7 +239,7 @@ $$\frac12\left[\binom{a+c}{j} + \binom{a}{j-c}\right] = \sum_{m=0}^{c/2} R^{(c)}
 
 （ $\binom{a}{k} = 0$ は $k < 0$ のとき。）式(21)を、 $a = 0.3,\ 0.5,\ 2.7,\ -0.5,\ 0.4 + 1.3\mathrm{i}$ 、 $c = 2, 4, 6, 8$ 、 $j \le 19$ で数値的に確認した（差は $10^{-38}$ 以下）。中央の項については、ベータ関数の恒等式
 
-$$\frac12 B(a+1, a+c+1) = \sum_{m=0}^{c/2} R^{(c)}_{2m+1}\, B(a+1, a+2m+2) \quad \dots (22)$$
+$$\frac12 B(a+1, a+c+1) = \sum_{m=0}^{c/2} R^{(c)}_{2m+1} B(a+1, a+2m+2) \quad \dots (22)$$
 
 が $a = \frac12$ 、 $c = 0, 2, 4, 6$ で成り立つ（差は $10^{-42}$ 程度）。式(17)の被積分関数についても、式(20)に対応するガンマ関数の比の恒等式が、 $a = 0.3,\ 1.2 + 0.5\mathrm{i},\ -0.4$ 、 $c = 0, \dots, 8$ で成り立つ（相対誤差 $10^{-29}$ 以下）。
 
