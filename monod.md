@@ -100,7 +100,9 @@ $$\psi(z)=-\gamma+\sum_{k\ge0}\left(\frac1{k+1}-\frac1{k+z}\right) \qquad (10)$$
 
 1. $\psi$ は各 $z=-m$ で1位の極を持つ。 $n=0$ の近くでは $\psi(n)+\gamma=-\frac1n+O(n)$ なので、 $\frac2n$ と合わせて2位の極になる。 $n=-m$ （ $m\ge1$ ）では $\frac2n\ne0$ なので1位の極である。
 2. $z=x+iy$ 、 $y\ne0$ とすると、(10) より
-   $$\mathrm{Im}\ \psi(z)=\sum_{k\ge0}\frac{y}{(x+k)^2+y^2}\ne0 \qquad (11)$$
+
+$$\mathrm{Im}\ \psi(z)=\sum_{k\ge0}\frac{y}{(x+k)^2+y^2}\ne0 \qquad (11)$$
+
    なので、 $\psi(z)=-\gamma$ （実数）とはならない。よって零点は実数である。実軸上では $\psi'(x)=\sum_{k\ge0}\frac1{(x+k)^2}>0$ なので、 $\psi$ は $(0,\infty)$ と各区間 $(-m-1,-m)$ で $-\infty$ から $+\infty$ へ狭義に増加する。したがって $\psi=-\gamma$ の解は各区間にちょうど1個あり、 $(0,\infty)$ では $\psi(1)=-\gamma$ より $n=1$ である。 $\psi'\ne0$ より零点は単純である。 $\frac2n$ は零点を持たない。∎
 
 $n=1$ は第3節の自明な均衡点に当たる（ $H_0=0$ ）。なお、 $a=b=-1$ は固定された1点なので、パラメータを動かす議論（第5節）はこの場合には現れない。
