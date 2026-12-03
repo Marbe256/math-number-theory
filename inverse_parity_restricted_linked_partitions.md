@@ -225,7 +225,7 @@ $$\frac{y}{e^y-1}+\frac y2=\frac y2\coth\frac y2$$
 
 **注意（係数比較との関係）**　式 (7) に定理1の形 $R^{(c)}_{2m+1}=\frac{2L_c}{c+1}\binom{c+1}{2m+1}D_{c-2m}$ を代入すると、 $L_c$ は両辺から消える。 $\binom{c+1}{2m+1}\binom{2m+1}{j}=\binom{c+1}{j}\binom{c+1-j}{2m+1-j}$ と $\binom{c}{j}\big/\binom{c+1}{j}=\frac{c+1-j}{c+1}$ を用いると、 $M=c+1-j$、 $h=c-2m$ として
 
-$$\sum_{\substack{h\ \text{偶数}\\ 0\le h\le M-1}}\binom{M}{h}D_h=\frac M2\qquad(M\ge2) \qquad (14)$$
+$$\sum_{\substack{h\ \text{偶数} \newline 0\le h\le M-1}}\binom{M}{h}D_h=\frac M2\qquad(M\ge2) \qquad (14)$$
 
 となる。この式は $M$ だけに依存し、 $c$ と $j$ に個別には依存しない。 $D_h=B_h$ のとき、式 (14) はベルヌーイ数の古典的な漸化式 $\sum_{h=0}^{M-1}\binom{M}{h}B_h=0$ と同じものである（ $B_1=-\frac12$ であり、3以上の奇数 $h$ では $B_h=0$ である）。 $M$ が奇数の式は $D_{M-1}$ を定め、 $M$ が偶数の式は検算になる。 $j=0$（ $M=c+1$ ）の場合が、[Mat-EC] の式 (18) である。
 
@@ -424,7 +424,7 @@ $$nP(j)=\sum_{i\ \text{奇数}}2R^{(j)}_in^{j+1-i}P(i)$$
 
 と展開すると、
 
-$$nP(c)=\sum_{\substack{i=1\\ i\ \text{奇数}}}^{c}M_{c,i}n^{c+1-i}P(i),\qquad M_{c,i}=\sum_{\substack{j=i-1\\ j\ \text{偶数}}}^{c-1}\binom{c}{j}A_{c-j}\cdot2R^{(j)}_i \qquad (\mathrm{A}.6)$$
+$$nP(c)=\sum_{\substack{i=1 \newline i\ \text{奇数}}}^{c}M_{c,i}n^{c+1-i}P(i),\qquad M_{c,i}=\sum_{\substack{j=i-1 \newline j\ \text{偶数}}}^{c-1}\binom{c}{j}A_{c-j}\cdot2R^{(j)}_i \qquad (\mathrm{A}.6)$$
 
 を得る。
 

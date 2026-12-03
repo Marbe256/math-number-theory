@@ -160,7 +160,7 @@ $$
 奇数次 $N$ から偶数次基底 $M$ へ至るすべての経路の係数の総和を $C(N, M)$ とする。式(13)の性質とパリティ制限を統合し、可能なすべての経路長 $r$ （直通の $r=1$ から最大ステップ数の $m = (N-M+1)/2$ まで）について、重み $\left(-\frac{1}{2}\right)^r$ と共に足し合わせることで、以下の「パリティ制限付き連鎖分割定理」が導出される。
 
 $$
-C(N, M) = - \sum_{r=1}^{(N-M+1)/2} \left( -\frac{1}{2} \right)^r \sum_{\substack{d_1 + \dots + d_r = N - M \\ d_1, \dots, d_{r-1} \text{ は正の偶数} \\ d_r \text{ は正の奇数}}} \frac{N!}{d_1! d_2! \dots d_r! \cdot M!} \quad \dots (14)
+C(N, M) = - \sum_{r=1}^{(N-M+1)/2} \left( -\frac{1}{2} \right)^r \sum_{\substack{d_1 + \dots + d_r = N - M \newline d_1, \dots, d_{r-1} \text{ は正の偶数} \newline d_r \text{ は正の奇数}}} \frac{N!}{d_1! d_2! \dots d_r! \cdot M!} \quad \dots (14)
 $$
 
 式(14)は、多項式差分における階層的な係数遷移が、情報を初期状態 $N$ から最終状態 $M$ と経由した各ステップの落差へと一斉に分配する多項係数の和として記述できることを示している。
@@ -172,7 +172,7 @@ $$
 式(14)から $\frac{N!}{M!} = \binom{N}{M}(N-M)!$ をくくり出し、終端係数（ $M=0$、すなわち $c$ 次のべき乗和の調整係数 $A_c = C(c, 0)$）に注目する。
 
 $$
-A_c = - c! \sum_{r=1}^{(c+1)/2} \left( -\frac{1}{2} \right)^r \sum_{\substack{d_1 + \dots + d_r = c \\ d_i \text{ の偶奇制限}}} \frac{1}{d_1! d_2! \dots d_r!} \quad \dots (15)
+A_c = - c! \sum_{r=1}^{(c+1)/2} \left( -\frac{1}{2} \right)^r \sum_{\substack{d_1 + \dots + d_r = c \newline d_i \text{ の偶奇制限}}} \frac{1}{d_1! d_2! \dots d_r!} \quad \dots (15)
 $$
 
 式(15)の右辺にある $\sum \frac{1}{d_1! \dots d_r!}$ は、指数型母関数の積の展開係数に該当する。

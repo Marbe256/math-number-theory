@@ -120,7 +120,7 @@ $$
 中継ノードが奇数次に制限されるという「パリティ制限」の下で、各ステップの落差 $d_ j$ の階乗に初期状態の階乗 $c!$ を分配する多項係数を適用すると、基底係数 $R_ {2m}$ は以下の多項係数和として表される。
 
 $$
-R_ {2m} = - L_ c \binom{c}{2m} (c-2m)! \sum_ {r=1} \left( -\frac{1}{2} \right)^r \sum_ {\substack{d_ 1 + \dots + d_ r = c - 2m \\ d_ 1, \dots, d_ {r-1} \in \{2, 4, \dots\} \\ d_ r \in \{1, 3, \dots\}}} \frac{1}{d_ 1! d_ 2! \dots d_ r!} \qquad (14)
+R_ {2m} = - L_ c \binom{c}{2m} (c-2m)! \sum_ {r=1} \left( -\frac{1}{2} \right)^r \sum_ {\substack{d_ 1 + \dots + d_ r = c - 2m \newline d_ 1, \dots, d_ {r-1} \in \{2, 4, \dots\} \newline d_ r \in \{1, 3, \dots\}}} \frac{1}{d_ 1! d_ 2! \dots d_ r!} \qquad (14)
 $$
 
 式(12)の右辺におけるシグマ項は、第2章で示した母関数の展開係数と一致する。解析的には、この経路の総和は双曲線正接関数 $\tanh(t/2)$ のマクローリン展開へ収束し、その係数はジェノッキ数 $G_ k$ を用いて記述される。
