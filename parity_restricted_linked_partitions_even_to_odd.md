@@ -66,7 +66,7 @@ $$
 $c\ge0$ を偶数とする。左辺に $S_{0,c}$ を取り出すため、式 (6) の $c$ を $c+2$ に置き換える。すなわち、 $S_{0,c}$ を取り出すには、 $c+2$ 次の式を用いる。この式の $j=c+1$ の項は $-(c+2)nS_{0,c+1}$、 $j=c$ の項は $\binom{c+2}{2}n^2S_{0,c}$ である。 $j=c$ の項だけを左辺に残し、両辺を $n\binom{c+2}{2}$ で割ると、次の式を得る。
 
 $$
-nS_{0,c}=\sum_{d\ \text{奇数},\ d\le c+1}\frac{\binom{c+2}{d}}{\binom{c+2}{2}}n^{c+1-d}S_{0,d}-\sum_{j\ \text{偶数},\ j<c}\frac{\binom{c+2}{j}}{\binom{c+2}{2}}n^{c+1-j}S_{0,j} \quad \dots (7)
+nS_{0,c}=\sum_{d\ \text{奇数},\ d\le c+1}\frac{\binom{c+2}{d}}{\binom{c+2}{2}}n^{c+1-d}S_{0,d}-\sum_{j\ \text{偶数},\ j\lt c}\frac{\binom{c+2}{j}}{\binom{c+2}{2}}n^{c+1-j}S_{0,j} \quad \dots (7)
 $$
 
 式 (7) の右辺には、奇数差の項と、 $S_{0,c}$ より低次の偶数差の項だけが現れる。奇数差の項はそのまま残し、偶数差の項は $n^{c+1-j}S_{0,j}=n^{c-j}\cdot nS_{0,j}$ と分けて、 $nS_{0,j}$ に式 (7) を再び適用する。このとき、 $S_{0,d}$ の項に付く $n$ の指数は $(c-j)+(j+1-d)=c+1-d$ となり、適用の前後で変わらない。最も簡単な $c=0$ の場合は次のとおりである。
@@ -264,7 +264,7 @@ $$
 前論文の連鎖分割は、 $c$ を奇数として $S_{0,c}=\sum_{j}C(c,2j)n^{c-2j}S_{0,2j}$ と書ける。ここで $C(c,2j)=\binom{c}{2j}A_{c-2j}$ であり、 $A_h$ は $\tanh\frac t2=\sum_{h\ \text{奇数}}A_h\frac{t^h}{h!}$ の係数である [Mat-PR]。この係数を並べた行列と、本論文の係数 $R^{(c)}_d$ を並べた行列は、定数 $L_c$ を除いて互いの逆行列である。すなわち、偶数 $c$ と $0\le 2j\le c$ に対し、
 
 $$
-\sum_{d=2j+1,2j+3,\ldots,c+1}R^{(c)}_dC(d,2j)=\begin{cases}L_c&(2j=c)\\0&(2j<c)\end{cases} \quad \dots (25)
+\sum_{d=2j+1,2j+3,\ldots,c+1}R^{(c)}_dC(d,2j)=\begin{cases}L_c&(2j=c)\\0&(2j\lt c)\end{cases} \quad \dots (25)
 $$
 
 が成り立つ。実際、式 (23) と $C(d,2j)$ の定義から、 $h=c+1-d$, $g=d-2j$ とおくと、左辺は
@@ -273,7 +273,7 @@ $$
 \frac{2L_cc!}{(2j)!}\sum_{h+g=c+1-2j}\frac{B_h}{h!}\cdot\frac{A_g}{g!}
 $$
 
-となる。この和は、 $\frac t2\coth\frac t2\cdot\tanh\frac t2=\frac t2$ の $t^{c+1-2j}$ の係数である。したがって、 $2j=c$ のときは $\frac{2L_cc!}{c!}\cdot\frac12=L_c$ であり、 $2j<c$ のときは $0$ である。
+となる。この和は、 $\frac t2\coth\frac t2\cdot\tanh\frac t2=\frac t2$ の $t^{c+1-2j}$ の係数である。したがって、 $2j=c$ のときは $\frac{2L_cc!}{c!}\cdot\frac12=L_c$ であり、 $2j\lt c$ のときは $0$ である。
 
 式 (25) の理由は、 $\tanh\frac t2$ と $\coth\frac t2$ が互いの逆数であることにある。なお、ジェノッキ数とベルヌーイ数の間の因子 $(1-2^k)$ は、これとは別の恒等式 $\tanh\frac t2=2\coth t-\coth\frac t2$ から生じる。
 
